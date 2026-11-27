@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>أسيل باوجيه | مطورة ويب ومصممة UI/UX</title>
+  <meta name="description" content="موقع أعمال أسيل أيمن باوجيه، مطورة ويب ومصممة واجهات وتجربة مستخدم من جدة، المملكة العربية السعودية.">
+  <meta name="theme-color" content="#155B5C">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Aseel Bawajeeh | Web Developer & UI/UX Designer">
+  <meta property="og:description" content="أحوّل الأفكار إلى تجارب رقمية مميزة.">
+  <meta property="og:locale" content="ar_SA">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"Person","name":"Aseel Ayman Bawajeeh","alternateName":"أسيل أيمن باوجيه","jobTitle":"Web Developer | UI/UX Designer","email":"mailto:bawajeehaseel75@gmail.com","telephone":"0582895721","address":{"@type":"PostalAddress","addressLocality":"Jeddah","addressCountry":"SA"}}
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main" data-i18n="skip">انتقل إلى المحتوى</a>
+
+  <header class="nav" id="nav">
+    <div class="container nav__inner">
+      <a href="#home" class="brand">
+        <span class="brand__mark">A</span>
+        <span class="brand__name">Aseel Bawajeeh</span>
+      </a>
+      <nav class="menu" id="menu" aria-label="Main">
+        <a href="#about" data-i18n="nav.about"></a>
+        <a href="#skills" data-i18n="nav.skills"></a>
+        <a href="#projects" data-i18n="nav.projects"></a>
+        <a href="#experience" data-i18n="nav.experience"></a>
+        <a href="#education" data-i18n="nav.education"></a>
+        <a href="#services" data-i18n="nav.services"></a>
+        <a href="#contact" data-i18n="nav.contact"></a>
+      </nav>
+      <div class="nav__actions">
+        <button class="lang-btn" id="langBtn" type="button" aria-label="Switch language"></button>
+        <button class="burger" id="burger" type="button" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero" id="home">
+      <div class="container hero__grid">
+        <div class="hero__text reveal">
+          <p class="hero__hi" data-i18n="hero.hi"></p>
+          <h1 data-i18n="hero.title"></h1>
+          <p class="hero__intro" data-i18n="hero.intro"></p>
+          <p class="hero__role" dir="ltr">Web Developer | UI/UX Designer</p>
+          <div class="hero__cta">
+            <a class="btn btn--primary" href="#projects" data-i18n="hero.cta1"></a>
+            <a class="btn btn--ghost" href="#contact" data-i18n="hero.cta2"></a>
+          </div>
+        </div>
+        <div class="hero__photo reveal">
+          <div class="photo">
+            <span class="photo__fallback">A</span>
+            <img src="assets/profile.jpg" alt="" id="profileImg" onerror="this.remove()">
+          </div>
+          <span class="blob blob--gold"></span>
+          <span class="blob blob--green"></span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about"><div class="container" id="aboutBox"></div></section>
+    <section class="section section--alt" id="skills"><div class="container" id="skillsBox"></div></section>
+    <section class="section" id="projects"><div class="container" id="projectsBox"></div></section>
+    <section class="section section--alt" id="experience"><div class="container" id="experienceBox"></div></section>
+    <section class="section" id="education"><div class="container" id="educationBox"></div></section>
+    <section class="section section--alt" id="services"><div class="container" id="servicesBox"></div></section>
+
+    <!-- Contact -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section__head reveal">
+          <h2 data-i18n="contact.title"></h2>
+          <p data-i18n="contact.sub"></p>
+        </div>
+        <div class="contact">
+          <div class="contact__info reveal" id="contactInfo"></div>
+          <form class="form reveal" id="contactForm" novalidate>
+            <div class="field">
+              <label for="f_name" data-i18n="contact.name"></label>
+              <input id="f_name" name="name" type="text" autocomplete="name" required>
+              <small class="err" data-err="name"></small>
+            </div>
+            <div class="field">
+              <label for="f_email" data-i18n="contact.email"></label>
+              <input id="f_email" name="email" type="email" autocomplete="email" dir="ltr" required>
+              <small class="err" data-err="email"></small>
+            </div>
+            <div class="field">
+              <label for="f_service" data-i18n="contact.service"></label>
+              <select id="f_service" name="service" required></select>
+              <small class="err" data-err="service"></small>
+            </div>
+            <div class="field">
+              <label for="f_subject" data-i18n="contact.subject"></label>
+              <input id="f_subject" name="subject" type="text" required>
+              <small class="err" data-err="subject"></small>
+            </div>
+            <div class="field field--full">
+              <label for="f_message" data-i18n="contact.message"></label>
+              <textarea id="f_message" name="message" rows="5" required></textarea>
+              <small class="err" data-err="message"></small>
+            </div>
+            <!-- حقل فخّ للروبوتات (honeypot): يجب أن يبقى فارغاً -->
+            <div class="hp" aria-hidden="true">
+              <label>Website <input type="text" name="_gotcha" tabindex="-1" autocomplete="off"></label>
+            </div>
+            <div class="field field--full">
+              <button class="btn btn--primary btn--block" type="submit" id="sendBtn" data-i18n="contact.send"></button>
+              <p class="status" id="formStatus" role="status" aria-live="polite"></p>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div>
+        <strong class="footer__name">Aseel Bawajeeh</strong>
+        <p dir="ltr" class="footer__role">Web Developer | UI/UX Designer</p>
+      </div>
+      <nav class="footer__links" id="footerLinks"></nav>
+      <div class="footer__contact">
+        <a href="mailto:bawajeehaseel75@gmail.com" dir="ltr">bawajeehaseel75@gmail.com</a>
+      </div>
+    </div>
+    <div class="container footer__copy" id="copyright"></div>
+  </footer>
+
+  <button class="to-top" id="toTop" type="button" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+  </button>
+
+  <!-- Project details modal -->
+  <div class="modal" id="modal" hidden>
+    <div class="modal__backdrop" data-close></div>
+    <div class="modal__card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal__close" type="button" data-close aria-label="Close">×</button>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
